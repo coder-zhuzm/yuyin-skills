@@ -1,5 +1,9 @@
 # 变更记录
 
+## 0.3.8
+
+- refactor(yuyin-dev): 按需读取参考，精简功能评估与小改动流程 (d38bf5a)
+
 ## 0.3.7
 
 - docs: add MIT license and update package metadata [skip ci] (9477801)
