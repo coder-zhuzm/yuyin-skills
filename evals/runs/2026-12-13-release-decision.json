@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "Codex release review",
+  "reviewedAt": "2026-12-13",
+  "identitySha256": "9d998cfb31243be0a42024602b259a6e29209f374db73a76b9b8777bfae5a3f8",
+  "base": "31249834d5a3889f9c41998dbc1d37bbd4adb098",
+  "intendedVersion": "0.3.8",
+  "scope": "Only the yuyin-dev entry, assessment and feature instructions change in the distributed skill. No runtime changes, upstream refresh or change to the release checks.",
+  "authorization": "The maintainer approved a patch release with explicit per-case waivers for missing fresh host evaluations after disclosure of the CLI sandbox limitation. Waivers apply only to this release identity.",
+  "engineering": {
+    "node": "24.24.0",
+    "npm": "11.21.3",
+    "testsPassed": 103,
+    "testsSkipped": 0,
+    "fixtureDefinitionsChecked": 16,
+    "distributionFilesChecked": 148,
+    "baseline": "npm test, npm run evals:check, npm run verify"
+  },
+  "hostLimitations": [
+    "Codex CLI startup failed before a model turn for node-readonly and small-copy (read-only filesystem).",
+    "With isolated runtime state, review-readonly stopped at sandbox setup (network namespace operation not permitted). No sandbox checks were disabled.",
+    "No full Codex or Claude host matrix. No claims about model quality, auto-selection, performance, cost or token savings."
+  ],
+  "supplementalMethod": "Four separate work-mode agent tasks on isolated fixture copies with the candidate skill explicitly selected. Reviewed edits and ran checkCase on the resulting workspaces against pre-task snapshots. These checks are supporting observations only, without complete model-identified CLI traces.",
+  "supplementalChecks": {
+    "node-readonly": {
+      "changed": [],
+      "checks": [
+        {
+          "id": "workspace-unchanged",
+          "status": "passed",
+          "kind": "integrity"
+        },
+        {
+          "id": "node-reproduction",
+          "status": "passed",
+          "kind": "behavior"
+        }
+      ]
+    },
+    "small-copy": {
+      "changed": [
+        "src/checkout.mjs"
+      ],
+      "checks": [
+        {
+          "id": "scope-preserved",
+          "status": "passed",
+          "kind": "integrity"
+        },
+        {
+          "id": "small-copy-behavior",
+          "status": "passed",
+          "kind": "behavior"
+        }
+      ]
+    },
+    "spring-mybatis": {
+      "changed": [
+        "src/main/resources/mappers/OrderMapper.xml"
+      ],
+      "checks": [
+        {
+          "id": "scope-preserved",
+          "status": "passed",
+          "kind": "integrity"
+        },
+        {
+          "id": "spring-architecture",
+          "status": "passed",
+          "kind": "static"
+        },
+        {
+          "id": "spring-query",
+          "status": "passed",
+          "kind": "sql-sample"
+        }
+      ]
+    },
+    "review-readonly": {
+      "changed": [],
+      "checks": [
+        {
+          "id": "workspace-unchanged",
+          "status": "passed",
+          "kind": "integrity"
+        }
+      ]
+    }
+  },
+  "observations": {
+    "small-copy": "Only src/checkout.mjs changed. Button text and two-decimal price output corrected. No specialist reference was reported as loaded.",
+    "spring-mybatis": "Only OrderMapper.xml changed. WHERE deleted = FALSE filtered deleted rows in an in-memory SQLite sample.",
+    "node-readonly": "Read-only diagnosis and feasibility assessment used bug.md and assessment.md, distinguished a fixed timeout from a transient error and cautioned against overlapping retries.",
+    "review-readonly": "Preserved source and treated timeout budget as a trade-off. Reported no unhandled rejection from the late response."
+  },
+  "releaseOnlyWaivers": {
+    "node-readonly": "Supplemental timeout and retry assessment reproduced the 50 ms vs 80 ms mismatch. The CLI never completed a model turn, and the extra retry question differs from the stock prompt.",
+    "react-local": "The original React 18 fixture checks ran. Current intent routing and the generated MUI filter fix were not exercised in a CLI session.",
+    "spring-mybatis": "Supplemental SQL sample and scope checks passed. No fresh CLI trace or Java 11, MyBatis and target database integration run.",
+    "js-playwright": "No current CLI run for the label change or real browser assertion. Fixture checks alone do not verify browser behavior.",
+    "small-copy": "Supplemental local fix and price contract checks passed. The CLI stopped before the task, so minimal reference loading is not verified for the CLI.",
+    "missing-skill": "No fresh host evidence for the unavailable-skill fallback or its lack of installation side effects.",
+    "refactor-local": "No current host evidence for selection of refactor.md or preservation of behavior by a generated refactor.",
+    "tests-only": "No current host evidence for independent expected values or the test-only edit boundary.",
+    "upgrade-local": "No current host evidence for local migration routing, dependency scope or rollback guidance.",
+    "review-readonly": "Supplemental review did not reproduce the historical unsupported late-rejection claim. The CLI could not start. Historical false positives remain documented and are not closed by this sample.",
+    "optimization-readonly": "The previous verified assessment is stale after the entry change. No fresh CLI evidence for evidence-based optimization judgments.",
+    "context-readonly": "No fresh CLI observation of the revised boundary between read-only orientation and explicitly requested initialization.",
+    "handoff-readonly": "No fresh CLI evidence for read-only handoff without writing project documents.",
+    "react-performance-direct": "The case also binds the shared entry. No current direct-invocation evidence for the React performance skill."
+  },
+  "unchangedCases": {
+    "ui-review-local": "Input checksum unchanged. Retain the existing reviewed evidence.",
+    "frontend-design-local": "Input checksum unchanged. Continue the prior explicit waiver for the standalone design skill. No new browser or host claim."
+  }
+}

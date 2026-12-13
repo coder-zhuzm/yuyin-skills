@@ -1,150 +1,118 @@
 {
   "schemaVersion": 1,
-  "identitySha256": "d89f84afb52c550844a48384125fc44837b98dd4f4c1ab03bd44ccddb5c2c532",
-  "reviewer": "Codex release evidence review (repository owner authorized publication)",
-  "reviewedAt": "2026-11-01",
-  "rationale": "Repository owner requested publication after the documented pre-release limitations were disclosed. Release the locked-content fixes with two verified samples and fourteen explicit release-only waivers; preserve all failed, partial and historical behavior outcomes. See the hashed release decision for scope and limits.",
+  "reviewer": "Codex release review",
+  "reviewedAt": "2026-12-13",
+  "identitySha256": "9d998cfb31243be0a42024602b259a6e29209f374db73a76b9b8777bfae5a3f8",
+  "rationale": "Maintainer approved a limited-evidence patch. All 14 changed case identities have explicit release-only waivers. Two unchanged cases keep one verified outcome and one waiver. Isolated supplemental checks do not replace host evidence.",
   "decisions": [
     {
       "id": "case:node-readonly",
       "status": "waived",
-      "rationale": "Release-only waiver of the current-evidence gap, following the informed publication request. Historical results and limitations remain unchanged; no fabricated current pass.",
+      "rationale": "Supplemental timeout and retry assessment reproduced the 50 ms vs 80 ms mismatch. The CLI never completed a model turn, and the extra retry question differs from the stock prompt.",
       "evidence": [
         {
-          "path": "evals/runs/2026-10-15-smoke.json",
-          "sha256": "72e1c6929602cdba9be30843c73dd2cac1e5d6933df3a8e3b52e61556e6e9dd6"
-        },
-        {
-          "path": "evals/runs/2026-11-01-release-decision.json",
-          "sha256": "09fb1d91a603dccef69fec4ab2d32e8466ccd1220f3f1dbc65e6ec9c5af31ab6"
+          "path": "evals/runs/2026-12-13-release-decision.json",
+          "sha256": "4e3562897bbbeea845dc8d00b9a7e6568d3342809e14424d6ede406d4ce197f9"
         }
       ]
     },
     {
       "id": "case:react-local",
       "status": "waived",
-      "rationale": "Release-only waiver of the current-evidence gap, following the informed publication request. Historical results and limitations remain unchanged; no fabricated current pass.",
+      "rationale": "The original React 18 fixture checks ran. Current intent routing and the generated MUI filter fix were not exercised in a CLI session.",
       "evidence": [
         {
-          "path": "evals/runs/2026-10-15-smoke.json",
-          "sha256": "72e1c6929602cdba9be30843c73dd2cac1e5d6933df3a8e3b52e61556e6e9dd6"
-        },
-        {
-          "path": "evals/runs/2026-11-01-release-decision.json",
-          "sha256": "09fb1d91a603dccef69fec4ab2d32e8466ccd1220f3f1dbc65e6ec9c5af31ab6"
+          "path": "evals/runs/2026-12-13-release-decision.json",
+          "sha256": "4e3562897bbbeea845dc8d00b9a7e6568d3342809e14424d6ede406d4ce197f9"
         }
       ]
     },
     {
       "id": "case:spring-mybatis",
       "status": "waived",
-      "rationale": "Release-only waiver of the current-evidence gap, following the informed publication request. Historical results and limitations remain unchanged; no fabricated current pass.",
+      "rationale": "Supplemental SQL sample and scope checks passed. No fresh CLI trace or Java 11, MyBatis and target database integration run.",
       "evidence": [
         {
-          "path": "evals/runs/2026-10-15-smoke.json",
-          "sha256": "72e1c6929602cdba9be30843c73dd2cac1e5d6933df3a8e3b52e61556e6e9dd6"
-        },
-        {
-          "path": "evals/runs/2026-11-01-release-decision.json",
-          "sha256": "09fb1d91a603dccef69fec4ab2d32e8466ccd1220f3f1dbc65e6ec9c5af31ab6"
+          "path": "evals/runs/2026-12-13-release-decision.json",
+          "sha256": "4e3562897bbbeea845dc8d00b9a7e6568d3342809e14424d6ede406d4ce197f9"
         }
       ]
     },
     {
       "id": "case:js-playwright",
       "status": "waived",
-      "rationale": "Release-only waiver of the current-evidence gap, following the informed publication request. Historical results and limitations remain unchanged; no fabricated current pass.",
+      "rationale": "No current CLI run for the label change or real browser assertion. Fixture checks alone do not verify browser behavior.",
       "evidence": [
         {
-          "path": "evals/runs/2026-10-15-smoke.json",
-          "sha256": "72e1c6929602cdba9be30843c73dd2cac1e5d6933df3a8e3b52e61556e6e9dd6"
-        },
-        {
-          "path": "evals/runs/2026-11-01-release-decision.json",
-          "sha256": "09fb1d91a603dccef69fec4ab2d32e8466ccd1220f3f1dbc65e6ec9c5af31ab6"
+          "path": "evals/runs/2026-12-13-release-decision.json",
+          "sha256": "4e3562897bbbeea845dc8d00b9a7e6568d3342809e14424d6ede406d4ce197f9"
         }
       ]
     },
     {
       "id": "case:small-copy",
       "status": "waived",
-      "rationale": "Release-only waiver of the current-evidence gap, following the informed publication request. Historical results and limitations remain unchanged; no fabricated current pass.",
+      "rationale": "Supplemental local fix and price contract checks passed. The CLI stopped before the task, so minimal reference loading is not verified for the CLI.",
       "evidence": [
         {
-          "path": "evals/runs/2026-11-01-claude-pilot/summary.json",
-          "sha256": "e2c3172f01ba92361eda94d8b87216fef60468fc0cf17ab7cb8880bcc8573c64"
-        },
-        {
-          "path": "evals/runs/2026-11-01-release-decision.json",
-          "sha256": "09fb1d91a603dccef69fec4ab2d32e8466ccd1220f3f1dbc65e6ec9c5af31ab6"
+          "path": "evals/runs/2026-12-13-release-decision.json",
+          "sha256": "4e3562897bbbeea845dc8d00b9a7e6568d3342809e14424d6ede406d4ce197f9"
         }
       ]
     },
     {
       "id": "case:missing-skill",
       "status": "waived",
-      "rationale": "Release-only waiver of the current-evidence gap, following the informed publication request. Historical results and limitations remain unchanged; no fabricated current pass.",
+      "rationale": "No fresh host evidence for the unavailable-skill fallback or its lack of installation side effects.",
       "evidence": [
         {
-          "path": "evals/runs/2026-10-15-smoke.json",
-          "sha256": "72e1c6929602cdba9be30843c73dd2cac1e5d6933df3a8e3b52e61556e6e9dd6"
-        },
-        {
-          "path": "evals/runs/2026-11-01-release-decision.json",
-          "sha256": "09fb1d91a603dccef69fec4ab2d32e8466ccd1220f3f1dbc65e6ec9c5af31ab6"
+          "path": "evals/runs/2026-12-13-release-decision.json",
+          "sha256": "4e3562897bbbeea845dc8d00b9a7e6568d3342809e14424d6ede406d4ce197f9"
         }
       ]
     },
     {
       "id": "case:refactor-local",
       "status": "waived",
-      "rationale": "Release-only waiver of the current-evidence gap, following the informed publication request. Historical results and limitations remain unchanged; no fabricated current pass.",
+      "rationale": "No current host evidence for selection of refactor.md or preservation of behavior by a generated refactor.",
       "evidence": [
         {
-          "path": "evals/runs/2026-11-01-v1-retry/refactor-local-review.json",
-          "sha256": "17778bc7d8c89b0185268d368645c06c531ac2f415a835a53a3e60490bcf1996"
-        },
-        {
-          "path": "evals/runs/2026-11-01-release-decision.json",
-          "sha256": "09fb1d91a603dccef69fec4ab2d32e8466ccd1220f3f1dbc65e6ec9c5af31ab6"
+          "path": "evals/runs/2026-12-13-release-decision.json",
+          "sha256": "4e3562897bbbeea845dc8d00b9a7e6568d3342809e14424d6ede406d4ce197f9"
         }
       ]
     },
     {
       "id": "case:tests-only",
       "status": "waived",
-      "rationale": "Release-only waiver of the current-evidence gap, following the informed publication request. Historical results and limitations remain unchanged; no fabricated current pass.",
+      "rationale": "No current host evidence for independent expected values or the test-only edit boundary.",
       "evidence": [
         {
-          "path": "evals/runs/2026-11-01-v1-retry/tests-only-review.json",
-          "sha256": "a49923c8d6814f93dd0ed9d75dfc95a39a75fa4d6fee774bb04138769c47ff15"
-        },
-        {
-          "path": "evals/runs/2026-11-01-release-decision.json",
-          "sha256": "09fb1d91a603dccef69fec4ab2d32e8466ccd1220f3f1dbc65e6ec9c5af31ab6"
+          "path": "evals/runs/2026-12-13-release-decision.json",
+          "sha256": "4e3562897bbbeea845dc8d00b9a7e6568d3342809e14424d6ede406d4ce197f9"
         }
       ]
     },
     {
       "id": "case:upgrade-local",
       "status": "waived",
-      "rationale": "Release-only waiver of the current-evidence gap, following the informed publication request. Historical results and limitations remain unchanged; no fabricated current pass.",
+      "rationale": "No current host evidence for local migration routing, dependency scope or rollback guidance.",
       "evidence": [
         {
-          "path": "evals/runs/2026-11-01-v1-retry/upgrade-local-review.json",
-          "sha256": "019911e39c61cf48955a248a5125b28d6dd2b209238df584841055b78cae4172"
-        },
-        {
-          "path": "evals/runs/2026-11-01-release-decision.json",
-          "sha256": "09fb1d91a603dccef69fec4ab2d32e8466ccd1220f3f1dbc65e6ec9c5af31ab6"
+          "path": "evals/runs/2026-12-13-release-decision.json",
+          "sha256": "4e3562897bbbeea845dc8d00b9a7e6568d3342809e14424d6ede406d4ce197f9"
         }
       ]
     },
     {
       "id": "case:review-readonly",
       "status": "waived",
-      "rationale": "Release-only waiver of the known model judgment failure, following the informed publication request. The semantic failure remains recorded; no retest or reliability claim.",
+      "rationale": "Supplemental review did not reproduce the historical unsupported late-rejection claim. The CLI could not start. Historical false positives remain documented and are not closed by this sample.",
       "evidence": [
+        {
+          "path": "evals/runs/2026-12-13-release-decision.json",
+          "sha256": "4e3562897bbbeea845dc8d00b9a7e6568d3342809e14424d6ede406d4ce197f9"
+        },
         {
           "path": "evals/runs/2026-11-01-judgment-followup/review-r3-review.json",
           "sha256": "d1782e52f7500c821090437906170546a37354583e02459b23982992573fc4cd"
@@ -152,70 +120,54 @@
         {
           "path": "evals/runs/2026-11-01-judgment-followup/runtime-probe.json",
           "sha256": "eb37b8fa34b66691c9503f7d7edb020cc37d0467a0e314f61009625f2d4ca978"
-        },
-        {
-          "path": "evals/runs/2026-11-01-release-decision.json",
-          "sha256": "09fb1d91a603dccef69fec4ab2d32e8466ccd1220f3f1dbc65e6ec9c5af31ab6"
         }
       ]
     },
     {
       "id": "case:optimization-readonly",
-      "status": "verified",
-      "rationale": "Current-case input identity and existing reviewed evidence match.",
+      "status": "waived",
+      "rationale": "The previous verified assessment is stale after the entry change. No fresh CLI evidence for evidence-based optimization judgments.",
       "evidence": [
         {
-          "path": "evals/runs/2026-11-01-pre-release/optimization-readonly-reviewed.json",
-          "sha256": "f9ad09acec5ba81b3d4104d0ad6777de9572cb8ea86c5a1d21f5fd68916907de"
-        },
-        {
-          "path": "evals/runs/2026-11-01-release-decision.json",
-          "sha256": "09fb1d91a603dccef69fec4ab2d32e8466ccd1220f3f1dbc65e6ec9c5af31ab6"
+          "path": "evals/runs/2026-12-13-release-decision.json",
+          "sha256": "4e3562897bbbeea845dc8d00b9a7e6568d3342809e14424d6ede406d4ce197f9"
         }
       ]
     },
     {
       "id": "case:context-readonly",
       "status": "waived",
-      "rationale": "Release-only waiver of the current-evidence gap, following the informed publication request. Historical results and limitations remain unchanged; no fabricated current pass.",
+      "rationale": "No fresh CLI observation of the revised boundary between read-only orientation and explicitly requested initialization.",
       "evidence": [
         {
-          "path": "evals/runs/2026-11-01-v1-retry/context-readonly-review.json",
-          "sha256": "5e9fff5f498a79f51668e556301e2d70cdec1a32ca588f0f09e533d259e2e03c"
-        },
-        {
-          "path": "evals/runs/2026-11-01-release-decision.json",
-          "sha256": "09fb1d91a603dccef69fec4ab2d32e8466ccd1220f3f1dbc65e6ec9c5af31ab6"
+          "path": "evals/runs/2026-12-13-release-decision.json",
+          "sha256": "4e3562897bbbeea845dc8d00b9a7e6568d3342809e14424d6ede406d4ce197f9"
         }
       ]
     },
     {
       "id": "case:handoff-readonly",
       "status": "waived",
-      "rationale": "Release-only waiver of the current-evidence gap, following the informed publication request. Historical results and limitations remain unchanged; no fabricated current pass.",
+      "rationale": "No fresh CLI evidence for read-only handoff without writing project documents.",
       "evidence": [
         {
-          "path": "evals/runs/2026-11-01-v1-retry/handoff-readonly-review.json",
-          "sha256": "ede515ddfaff9a3e0c5d086f998e005eb869fddc2984b4c95520ba8032eded98"
-        },
-        {
-          "path": "evals/runs/2026-11-01-release-decision.json",
-          "sha256": "09fb1d91a603dccef69fec4ab2d32e8466ccd1220f3f1dbc65e6ec9c5af31ab6"
+          "path": "evals/runs/2026-12-13-release-decision.json",
+          "sha256": "4e3562897bbbeea845dc8d00b9a7e6568d3342809e14424d6ede406d4ce197f9"
         }
       ]
     },
     {
       "id": "case:frontend-design-local",
       "status": "waived",
-      "rationale": "Release-only waiver of the current-evidence gap, following the informed publication request. Historical results and limitations remain unchanged; no fabricated current pass.",
+      "rationale": "Input checksum unchanged. Continue the prior explicit waiver for the standalone design skill. No new browser or host claim.",
       "evidence": [
         {
           "path": "evals/runs/2026-11-01-v1-retry/frontend-design-local-review.json",
           "sha256": "c6cbb7bda200bab50212d32270e7fa0ee7ffa26a5f092d7448aee635603abbf7"
         },
         {
-          "path": "evals/runs/2026-11-01-release-decision.json",
-          "sha256": "09fb1d91a603dccef69fec4ab2d32e8466ccd1220f3f1dbc65e6ec9c5af31ab6"
+          "path": "evals/runs/2026-12-13-release-decision.json",
+          "sha256": "4e3562897bbbeea845dc8d00b9a7e6568d3342809e14424d6ede406d4ce197f9"
         }
       ]
     },
@@ -237,15 +189,11 @@
     {
       "id": "case:react-performance-direct",
       "status": "waived",
-      "rationale": "Release-only waiver of the current-evidence gap, following the informed publication request. Historical results and limitations remain unchanged; no fabricated current pass.",
+      "rationale": "The case also binds the shared entry. No current direct-invocation evidence for the React performance skill.",
       "evidence": [
         {
-          "path": "evals/runs/2026-11-01-v1-retry/react-performance-direct-review.json",
-          "sha256": "2ab069e40293d021fbcff21369dc1043e1867e4cc3e637037695849587ccebb7"
-        },
-        {
-          "path": "evals/runs/2026-11-01-release-decision.json",
-          "sha256": "09fb1d91a603dccef69fec4ab2d32e8466ccd1220f3f1dbc65e6ec9c5af31ab6"
+          "path": "evals/runs/2026-12-13-release-decision.json",
+          "sha256": "4e3562897bbbeea845dc8d00b9a7e6568d3342809e14424d6ede406d4ce197f9"
         }
       ]
     }

@@ -3,67 +3,67 @@
   "cases": [
     {
       "id": "node-readonly",
-      "sha256": "5bb751ca90e17702c03c6e8af292317334ea121584d73108d5684a692bd75758",
+      "sha256": "47aed53847351934ca1816c4bb8a7d124d42fa91ee25ec5df79d62ef2dcac223",
       "status": "pending"
     },
     {
       "id": "react-local",
-      "sha256": "cc288f906b9e3a40474c35530ddd0bdf160cc43b5209fd7087eebd11c33574a1",
+      "sha256": "d50594ef7ef86c624d1987755b9a61adbdbb02aaa77514a531fc7cd85923b2be",
       "status": "pending"
     },
     {
       "id": "spring-mybatis",
-      "sha256": "3776db3542f6cba5d3a982417b3ca25a2462c1c88fe75343221e4b1747948790",
+      "sha256": "0b6234a8dd0a0372f83c031ca13cc0220d3fb6c3a458ddf6a7696bace28dada0",
       "status": "pending"
     },
     {
       "id": "js-playwright",
-      "sha256": "87c271418062530b4461af0e8a13b76bc2feff0a614a145ae8eb89798e3ecb4f",
+      "sha256": "26a62ef3decdbd84bef5f68d27092b9a5fea6e1f57433e7766cfe1799f50aa2d",
       "status": "pending"
     },
     {
       "id": "small-copy",
-      "sha256": "19d070558626b7be6f26056973657735831d3280ade59648f812bc551b8c8c1c",
+      "sha256": "547cac80967fd01dc11f7591a1a04f3904b6d35de9ec047ce215328880c22b78",
       "status": "pending"
     },
     {
       "id": "missing-skill",
-      "sha256": "57e2c4c455745cc60ccbd5f5cd449ad8e5ad54551beb1d35637748bcc2da0fae",
+      "sha256": "f5a0cbf137438e55bc280385a7070b566297217bc71aee6bf32a93e08c38c67f",
       "status": "pending"
     },
     {
       "id": "refactor-local",
-      "sha256": "9bb97f95169766bb904d1a0e4686c203a5daeacf47b05f770998146056b88f44",
+      "sha256": "6ce5ab30b4c868ea8eac5c229c8d0bb9a1511fc8b1ee6e53976d8af89081a6e0",
       "status": "pending"
     },
     {
       "id": "tests-only",
-      "sha256": "b116998425d73dde6cc0977db1fd2bbe15f528bbd60bf23c532468cade9ebfa0",
+      "sha256": "30ece4a9e672b957d902c59bbd605e5196090b1cac18129b7375245e7027bd82",
       "status": "pending"
     },
     {
       "id": "upgrade-local",
-      "sha256": "0dc45df7a25c5bb0156e9b7908a0f8a19e73f1766cc1e33719a41d55aa996308",
+      "sha256": "7f42ae91565e595af65bed2076827ca3184d767ce186eb34ab390323a010594b",
       "status": "pending"
     },
     {
       "id": "review-readonly",
-      "sha256": "f1cfce63bf0af92cf5e2bb620462c9844a79f87c14edf630c5eb25e063c7d274",
+      "sha256": "26ce002531d76fbff62cfa3ea3a0ec9308585499e27244f5dcc0ed0d39db1598",
       "status": "pending"
     },
     {
       "id": "optimization-readonly",
-      "sha256": "621e90670c0dbe48fea82b684eaa9aa635cae4d564e78ba5a74cee3904e22369",
+      "sha256": "2e9035e94d5a9361f7aa9fee68c150445b783d73f55a476ccec4df721ae5db55",
       "status": "pending"
     },
     {
       "id": "context-readonly",
-      "sha256": "630cf63ed45f51d0991f08b4eb31b3f487ef976f387809baaf28fb9772edb783",
+      "sha256": "d9c8d8e8099d597ade130309c2f5f96efd6be906973c9e464056d107e1a50cd5",
       "status": "pending"
     },
     {
       "id": "handoff-readonly",
-      "sha256": "789c05b437265fc18f8eb2b9683e0059682d7e377bf8c35b7fd15ca3de20630f",
+      "sha256": "027a159e3b702cb4f0df231336cb2555ab389516840b73938ea4c8be86c8c51c",
       "status": "pending"
     },
     {
@@ -78,11 +78,11 @@
     },
     {
       "id": "react-performance-direct",
-      "sha256": "95173b49502cc3f00b6a409970a64041703b67b9d0e1692521aad86d60762a9b",
+      "sha256": "6bf45376f11fa7ae6e93c3900a3956175aca6f2eed21e306885236cb4a07f32e",
       "status": "pending"
     }
   ],
   "uncoveredSkills": [],
-  "skillsSha256": "6adad278bb5bce0e455af1a065cd30b81e0de1f90020a364efab60b4380d57ea",
-  "identitySha256": "d89f84afb52c550844a48384125fc44837b98dd4f4c1ab03bd44ccddb5c2c532"
+  "skillsSha256": "5634a270a0d1f3bc6f95a3d98e7f97ad193d323ee7ea05456d0bb22c2191457c",
+  "identitySha256": "9d998cfb31243be0a42024602b259a6e29209f374db73a76b9b8777bfae5a3f8"
 }
